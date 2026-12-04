@@ -1,15 +1,1 @@
-{
-    "name": "Money Manager",
-    "short_name": "MoneyMgr",
-    "start_url": "./index.html",
-    "display": "standalone",
-    "background_color": "#f1f5f9",
-    "theme_color": "#0f172a",
-    "icons": [
-      {
-        "src": "https://cdn-icons-png.flaticon.com/512/2830/2830284.png",
-        "sizes": "512x512",
-        "type": "image/png"
-      }
-    ]
-  }
+{"name":"Money Manager","short_name":"MoneyMgr","start_url":"./index.html","display":"standalone","background_color":"#f1f5f9","theme_color":"#0f172a","icons":[{"src":"data:image/svg+xml,<svg xmlns='[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230f172a'/><text y='.9em' x='22' font-size='70' fill='white'>₹</text></svg>","sizes":"512x512","type":"image/svg+xml"}]}
