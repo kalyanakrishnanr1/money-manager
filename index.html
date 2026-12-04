@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>Money Manager</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Money Manager</h1>
+    <input type="month" id="monthFilter" aria-label="Select Month" />
+  </header>
+
+  <main>
+    <!-- Overall Monthly Summary -->
+    <section class="summary-card">
+      <h2>Monthly Overview</h2>
+      <div class="summary-grid">
+        <div class="stat income">
+          <span>Income</span>
+          <strong id="totalIncome">₹0</strong>
+        </div>
+        <div class="stat expense">
+          <span>Expense</span>
+          <strong id="totalExpense">₹0</strong>
+        </div>
+        <div class="stat balance">
+          <span>Net Balance</span>
+          <strong id="netBalance">₹0</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bank Accounts Section -->
+    <section class="card">
+      <div class="section-header">
+        <h2>Bank Accounts</h2>
+      </div>
+      <form id="accountForm" class="inline-form">
+        <input type="text" id="accountName" placeholder="e.g., HDFC, SBI, Cash" required />
+        <button type="submit">+ Add</button>
+      </form>
+      <div id="accountsList" class="accounts-grid"></div>
+    </section>
+
+    <!-- Add Transaction Section -->
+    <section class="card">
+      <h2>Add Transaction</h2>
+      <form id="txForm" class="stack-form">
+        <div class="row">
+          <select id="txAccount" required></select>
+          <select id="txType" required>
+            <option value="expense">Expense (-)</option>
+            <option value="income">Income (+)</option>
+          </select>
+        </div>
+        <div class="row">
+          <select id="txCategory" required></select>
+          <input type="number" id="txAmount" placeholder="Amount" min="0.01" step="0.01" required />
+        </div>
+        <div class="row">
+          <input type="date" id="txDate" required />
+          <input type="text" id="txNote" placeholder="Note (Optional)" />
+        </div>
+        <button type="submit" class="primary-btn">Save Transaction</button>
+      </form>
+    </section>
+
+    <!-- Filtered Transactions List -->
+    <section class="card">
+      <div class="section-header">
+        <h2>Transactions</h2>
+        <select id="filterAccount">
+          <option value="all">All Accounts</option>
+        </select>
+      </div>
+      <ul id="txList" class="tx-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
